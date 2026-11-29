@@ -1,3 +1,3 @@
 :HL["/developer-portfolio/_next/static/css/1f534aa3ee4de275.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"Xywgj5ROYx4yh52nZQtWN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"GTlfXAm9A7RQwf0XpZopL","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
