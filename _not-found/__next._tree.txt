@@ -1,4 +1,4 @@
-:HL["/_next/static/css/859186739d8ca01d.css","style"]
+:HL["/developer-portfolio/_next/static/css/1f534aa3ee4de275.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"6J1GRL1A9grRqS43v9V3z","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"BUokxkYVPGxGYQLlU-Em-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
