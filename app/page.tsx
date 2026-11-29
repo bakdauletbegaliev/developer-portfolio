@@ -27,7 +27,7 @@ export default function Page() {
         </div>
         <div className="sculpture">
           <Image
-            src="/images/copper-loop.webp"
+            src="/developer-portfolio/images/copper-loop.webp"
             alt=""
             width={920}
             height={820}
