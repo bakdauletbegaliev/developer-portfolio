@@ -1,13 +1,11 @@
-/** @type {import('next').NextConfig} */
 const nextConfig = {
   output: "export",
   trailingSlash: true,
+  basePath: "/developer-portfolio",
+  assetPrefix: "/developer-portfolio/",
   images: {
     unoptimized: true,
   },
-  basePath: "/developer-portfolio",
-  assetPrefix: "/developer-portfolio/",
-  poweredByHeader: false,
 };
 
 export default nextConfig;
