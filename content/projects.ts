@@ -25,7 +25,7 @@ export const projects: Project[] = [
     summary:
       "A translation desk for product updates, code reviews, and team handoffs. Switch language and tone, then revisit previous drafts.",
     technologies: ["Next.js", "TypeScript", "OpenAI API"],
-    image: "/images/translate-desk.webp",
+    image: "/developer-portfolio/images/translate-desk.webp",
     alt: "AI Translate Studio translating an English product update into Spanish.",
     problem:
       "The same product update can sound right in a release note and too stiff in a team chat. Comparing translations should take a few clicks.",
@@ -59,7 +59,7 @@ export const projects: Project[] = [
     summary:
       "A personal issue tracker with a four-stage board, searchable tickets, and private workspaces synced through Firebase.",
     technologies: ["React", "TypeScript", "Firebase"],
-    image: "/images/bugflow-board.webp",
+    image: "/developer-portfolio/images/bugflow-board.webp",
     alt: "BugFlow showing issues grouped into Inbox, In progress, In review, and Done.",
     problem:
       "A small project needs a clear record of what broke, which issues deserve attention, and what has already been fixed.",
