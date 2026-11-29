@@ -1,0 +1,38 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-fc3b64d9ff4a32a7.js"
+3:"static/chunks/437-0f1f00a941b2a3b0.js"
+4:"static/chunks/app/work/%5Bslug%5D/page-a4b670e8132bd9b7.js"
+5:I[8500,["500","$2","437","$3","774","$4"],""]
+6:I[7121,[],""]
+7:I[4581,[],""]
+10:I[8437,["500","$2","437","$3","774","$4"],"Image"]
+17:"ViewportBoundary"
+18:I[484,[],"$17"]
+19:"MetadataBoundary"
+1a:I[484,[],"$19"]
+1b:"$Sreact.suspense"
+1c:I[6869,[],"IconMark"]
+:HL["/_next/static/css/859186739d8ca01d.css","style"]
+9:X
+c:X
+c:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"wrap case","children":[["$","$L5",null,{"className":"under back","href":"/#work","children":"Back to selected work"}],["$","header",null,{"className":"case-title","children":[["$","p",null,{"className":"eyebrow","children":[["$","i",null,{}],"Developer tools"]}],["$","h1",null,{"children":["BugFlow",["$","em",null,{"children":"."}]]}],["$","p",null,{"className":"intro","children":"A personal issue tracker with a four-stage board, searchable tickets, and private workspaces synced through Firebase."}],["$","div",null,{"className":"tags","children":[["$","span","React",{"children":"React"}],["$","span","TypeScript",{"children":"TypeScript"}],["$","span","Firebase",{"children":"Firebase"}]]}],"$undefined"]}],["$","div",null,{"className":"case-image frame green","children":["$","$L10",null,{"src":"/images/bugflow-board.webp","alt":"BugFlow showing issues grouped into Inbox, In progress, In review, and Done.","width":1248,"height":758,"sizes":"(max-width: 900px) 92vw, 1000px","priority":true}]}],["$","section",null,{"className":"pair","children":[["$","div",null,{"children":[["$","h2",null,{"children":"The problem"}],["$","p",null,{"children":"A small project needs a clear record of what broke, which issues deserve attention, and what has already been fixed."}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"The approach"}],["$","p",null,{"children":"Each issue has a title, description, area, priority, and status. Board and list views share the same data and filters, so switching views keeps the context."}]]}]]}],["$","section",null,{"className":"split","children":[["$","h2",null,{"children":"Engineering decisions"}],["$","div",null,{"children":[["$","article","Start with a working board",{"children":[["$","h3",null,{"children":"Start with a working board"}],["$","p",null,{"children":"A sample board persists in browser storage. It supports the same create, edit, move, and delete actions as a signed-in cloud workspace."}]]}],["$","article","Scope records to their owner",{"children":[["$","h3",null,{"children":"Scope records to their owner"}],"$L11"]}],"$L12"]}]]}],"$L13","$L14"]}],null,"$L15"]}],"p":"$@16","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"slug","t":"d","k":"bugflow","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"work","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/859186739d8ca01d.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"site-head","children":["$","div",null,{"className":"wrap nav-inner","children":[["$","$L5",null,{"href":"/","aria-label":"Bakdaulet Begaliev home","className":"brand","children":[["$","span",null,{"className":"monogram","children":"BB"}],["$","b",null,{"children":"Bakdaulet Begaliev"}]]}],["$","nav",null,{"aria-label":"Main navigation","children":[["$","$L5",null,{"href":"/#work","children":"Work"}],["$","$L5",null,{"href":"/#about","children":"About"}],["$","a",null,{"className":"gh","href":"https://github.com/bakdauletbegaliev","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":16,"height":16,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-github","aria-hidden":"true","children":[["$","path","tonef",{"d":"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"}],["$","path","9comsn",{"d":"M9 18c-4.51 2-5-2-7-2"}],"$undefined"]}]," GitHub"]}]]}]]}]}],["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"wrap missing","id":"main","children":[["$","h1",null,{"children":["Page not found",["$","em",null,{"children":"."}]]}],["$","p",null,{"children":"This page is unavailable."}],["$","$L5",null,{"className":"button dark","href":"/","children":"Return to portfolio"}]]}],[]]}],["$","footer",null,{"className":"wrap footer","children":[["$","span",null,{"children":"Bakdaulet Begaliev"}],["$","a",null,{"href":"https://github.com/bakdauletbegaliev","children":["@","bakdauletbegaliev"]}]]}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"BugFlow · Bakdaulet Begaliev"}],["$","meta","1",{"name":"description","content":"A personal issue tracker with a four-stage board, searchable tickets, and private workspaces synced through Firebase."}],["$","link","2",{"rel":"icon","href":"/icon.png?f12b38094051c7b8","type":"image/png","sizes":"128x128"}],["$","$L1c","3",{}]]}]}],null]}],null]}],"p":"$@1d","v":null,"s":"$9"}},"a":"$@1e","u":"$@1f","b":"6J1GRL1A9grRqS43v9V3z"}
+20:I[484,[],"OutletBoundary"]
+11:["$","p",null,{"children":"Firebase Authentication identifies the user. Firestore rules restrict the tickets collection to that account and validate the fields on every write."}]
+12:["$","article","Update only what changed",{"children":[["$","h3",null,{"children":"Update only what changed"}],["$","p",null,{"children":"Edits send a field-level patch. A Firestore snapshot listener delivers changes from other sessions to the board."}]]}]
+13:["$","section",null,{"className":"split","children":[["$","h2",null,{"children":"Try the workflow"}],["$","ol",null,{"children":[["$","li","Create an issue in Inbox and give it a high priority.",{"children":"Create an issue in Inbox and give it a high priority."}],["$","li","Move it to In progress by dragging it or changing its status in the editor.",{"children":"Move it to In progress by dragging it or changing its status in the editor."}],["$","li","Switch to the list and find the issue by title or reference.",{"children":"Switch to the list and find the issue by title or reference."}]]}]]}]
+14:["$","p",null,{"className":"next-case","children":["Next project"," ",["$","$L5",null,{"className":"under","href":"/work/ai-translate-studio","children":"AI Translate Studio"}]]}]
+15:["$","$L20",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
+9:300
+21:null
+1f:true
+9:C
+1e:0
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1d:"$undefined"
+16:"$undefined"
