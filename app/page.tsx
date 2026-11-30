@@ -6,6 +6,7 @@ import { projects } from "@/content/projects";
 
 export default function Page() {
   const words = profile.name.split(" ");
+
   return (
     <main id="main" className="wrap">
       <section className="hero">
@@ -25,6 +26,7 @@ export default function Page() {
             Explore my work
           </a>
         </div>
+
         <div className="sculpture">
           <Image
             src="/developer-portfolio/images/copper-loop.webp"
@@ -36,10 +38,12 @@ export default function Page() {
           />
         </div>
       </section>
+
       <section id="work" className="section work">
         <h2>
           Selected work<em>.</em>
         </h2>
+
         <div className="project-grid">
           {projects.map((p) => (
             <article key={p.slug} className="project">
@@ -56,16 +60,19 @@ export default function Page() {
                   sizes="(max-width: 700px) 95vw, 46vw"
                 />
               </Link>
+
               <p className="kind">{p.kind}</p>
               <h3>
                 <Link href={"/work/" + p.slug}>{p.name}</Link>
               </h3>
               <p className="summary">{p.summary}</p>
+
               <div className="tags">
                 {p.technologies.map((t) => (
                   <span key={t}>{t}</span>
                 ))}
               </div>
+
               <Link
                 className="under"
                 href={"/work/" + p.slug}
@@ -77,11 +84,36 @@ export default function Page() {
           ))}
         </div>
       </section>
+
+      <section className="section about" id="me">
+        <div>
+          <p className="eyebrow">
+            <i />
+            About me
+          </p>
+          <h2>
+            Learning and growing<em>.</em>
+          </h2>
+          <p className="about-copy">
+            I study at Astana IT University (AITU). I am interested in
+            building software that helps people solve everyday problems.
+            Working on BugFlow and AI Translate Studio has helped me turn
+            ideas into applications others can explore.
+          </p>
+          <p className="about-copy">
+            I want to become a stronger programmer, learn how developers
+            work together, and contribute to a real product. I am especially
+            interested in how teams review code, fix bugs, and ship new
+            features.
+          </p>
+        </div>
+      </section>
+
       <section className="section about" id="about">
         <div>
           <p className="eyebrow">
             <i />
-            About
+            About my work
           </p>
           <h2>
             How I build<em>.</em>
@@ -95,6 +127,7 @@ export default function Page() {
             Find me on GitHub
           </a>
         </div>
+
         <div className="approaches">
           {[
             {
