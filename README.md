@@ -1,41 +1,59 @@
 # Developer Portfolio
 
-A personal portfolio for **Bakdaulet Begaliev** with two application case studies. Built with the Next.js App Router, React, and TypeScript.
+The portfolio of **Bakdaulet Begaliev**, featuring two web application case studies. Built with Next.js, React, and TypeScript.
+
+**Live portfolio:** https://bakdauletbegaliev.github.io/developer-portfolio/  
+**GitHub profile:** https://github.com/bakdauletbegaliev
 
 ![Portfolio cover](public/images/portfolio-cover.jpg)
 
-## Open the portfolio
+## Featured projects
 
-Extract the full archive and open **demo.html**. The home page, case studies, artwork, and fonts work offline. Keep the `preview/` and `public/` folders beside the file.
+| Project | Live demo | Source code |
+| --- | --- | --- |
+| AI Translate Studio | [Open demo](https://ai-translate-studio-vs9f.vercel.app/) | [View repository](https://github.com/bakdauletbegaliev/ai-translate-studio) |
+| BugFlow | [Open demo](https://bugflow-pi-nine.vercel.app/) | [View repository](https://github.com/bakdauletbegaliev/bugflow) |
 
-## Run the source
+The portfolio includes a case study for each project, describing its features and implementation decisions.
 
-Use Node.js 22.14 or newer and npm. Run these commands in the directory containing `package.json`.
+## Run locally
 
-```sh
+Use Node.js 22.14 or newer. In the directory containing `package.json`, run:
+
+```bash
 npm ci
 npm run dev
 ```
 
-Open the local address printed by Next.js, usually `http://localhost:3000`.
+Open the address printed by Next.js, usually http://localhost:3000.
 
-## Explore
+On Windows PowerShell, use `npm.cmd` if PowerShell blocks `npm.ps1`:
 
-- The home page introduces the developer and links to both case studies.
-- AI Translate Studio covers translation modes, provider validation, and browser history.
-- BugFlow covers the issue lifecycle, Firebase Authentication, and user-owned records.
-- The GitHub link opens [@bakdauletbegaliev](https://github.com/bakdauletbegaliev).
+```powershell
+npm.cmd ci
+npm.cmd run dev
+```
 
-## Personalize
+## Project structure
 
-Edit `content/profile.ts` for the name, role, introduction, and GitHub handle. Edit `content/projects.ts` for case-study copy and technology lists. After a project is published, add its actual `sourceUrl` or `demoUrl` to display the corresponding link. The images live in `public/images/`.
+| Location | Purpose |
+| --- | --- |
+| `app/` | Pages and layouts |
+| `content/profile.ts` | Name, introduction, and GitHub profile |
+| `content/projects.ts` | Case studies and live project links |
+| `public/images/` | Portfolio artwork and project previews |
 
 ## Build
 
-```sh
+```bash
 npm run build
 npm run typecheck
-npm run build:demo
 ```
 
-The production website is exported to `out/`. Serve that directory at the root of a static host. `build:demo` rebuilds the double-click edition from the current export and keeps its links relative. Font license notices for the offline edition are in `preview/font-licenses.txt`.
+The static website is exported to `out/` and deployed to GitHub Pages through GitHub Actions. Pushing a change to `main` triggers a new deployment.
+
+The repository also includes an offline `demo.html` version. To regenerate it, run:
+
+```bash
+npm run build:demo
+```
