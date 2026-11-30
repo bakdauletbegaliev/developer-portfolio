@@ -15,7 +15,6 @@ export type Project = {
   demoUrl?: string;
 };
 
-// Add sourceUrl and demoUrl to an entry after publishing that project.
 export const projects: Project[] = [
   {
     slug: "ai-translate-studio",
@@ -24,17 +23,17 @@ export const projects: Project[] = [
     theme: "indigo",
     summary:
       "A translation desk for product updates, code reviews, and team handoffs. Switch language and tone, then revisit previous drafts.",
-    technologies: ["Next.js", "TypeScript", "OpenAI API"],
+    technologies: ["Next.js", "TypeScript", "LibreTranslate"],
     image: "/developer-portfolio/images/translate-desk.webp",
     alt: "AI Translate Studio translating an English product update into Spanish.",
     problem:
       "The same product update can sound right in a release note and too stiff in a team chat. Comparing translations should take a few clicks.",
     approach:
-      "The desk keeps the source and result side by side. Five languages and three tones share the same request format in the built-in examples and the live OpenAI integration.",
+      "The desk keeps the source and result side by side. Five languages and three tones share the same request format across built-in examples and supported translation providers.",
     decisions: [
       {
         title: "Keep the provider behind the server",
-        text: "A Next.js route handler validates the language pair, tone, and text length before calling OpenAI. The API key stays in the server environment.",
+        text: "A Next.js route handler validates the language pair, tone, and text length before sending a translation request.",
       },
       {
         title: "Make the first run reproducible",
@@ -50,6 +49,8 @@ export const projects: Project[] = [
       "Select Formal and translate again to compare the wording.",
       "Open History and restore an earlier version.",
     ],
+    sourceUrl: "https://github.com/bakdauletbegaliev/ai-translate-studio",
+    demoUrl: "https://ai-translate-studio-vs9f.vercel.app/",
   },
   {
     slug: "bugflow",
@@ -84,5 +85,7 @@ export const projects: Project[] = [
       "Move it to In progress by dragging it or changing its status in the editor.",
       "Switch to the list and find the issue by title or reference.",
     ],
+    sourceUrl: "https://github.com/bakdauletbegaliev/bugflow",
+    demoUrl: "https://bugflow-pi-nine.vercel.app",
   },
 ];
